@@ -5,3 +5,6 @@
 - NOTEPAD-TKINTER > dist > NOTEPAD
 
 ---
+#### Puedes hacer un acceso directo si quieres
+---
+###### -AScripter :D
